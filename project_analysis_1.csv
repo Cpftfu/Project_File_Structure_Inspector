@@ -1,0 +1,36 @@
+﻿Название файла;Количество строк;Размер (Кб);Путь к файлу
+dashboard.html;617;26,74;apexSelect\templates\recruiter
+add_vacancy.html;621;25,19;apexSelect\templates\vacancies
+home.html;655;23,56;apexSelect\templates
+views.py;623;23,55;apexSelect
+candidate_detail.html;498;21,70;apexSelect\templates\recruiter
+vacancy_detail.html;354;19,22;apexSelect\templates\vacancies
+vacancy_responses.html;352;15,80;apexSelect\templates\vacancies
+models.py;367;13,80;apexSelect
+vacancy_list.html;253;13,20;apexSelect\templates\vacancies
+my_responses.html;218;12,62;apexSelect\templates\vacancies
+forms.py;284;11,28;apexSelect
+user_profile.html;197;8,77;apexSelect\templates\recruiter
+user_list.html;210;8,54;apexSelect\templates\recruiter
+base.html;177;7,24;apexSelect\templates
+register.html;220;6,59;apexSelect\templates\registration
+admin.py;148;5,70;apexSelect
+login.html;165;4,56;apexSelect\templates\registration
+respond_vacancy.html;81;4,09;apexSelect\templates\vacancies
+settings.py;145;3,73;DjangoProject
+urls.py;67;3,08;apexSelect
+confirm_delete.html;67;3,00;apexSelect\templates\vacancies
+confirm_delete_response.html;38;1,77;apexSelect\templates\vacancies
+find_namespace.py;26;1,02;Корневая папка
+manage.py;22;0,67;Корневая папка
+urls.py;14;0,55;DjangoProject
+asgi.py;16;0,41;DjangoProject
+wsgi.py;16;0,41;DjangoProject
+README.md;1;0,23;Корневая папка
+пароли.txt;4;0,19;Корневая папка
+apps.py;5;0,10;apexSelect
+tests.py;3;0,06;apexSelect
+__init__.py;0;0,00;apexSelect
+__init__.py;0;0,00;DjangoProject
+
+ИТОГО:;6464 строк;267,37 Кб;Всего файлов: 33
